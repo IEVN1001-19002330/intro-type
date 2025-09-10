@@ -5,7 +5,10 @@ import { setupCounter } from './counter.ts'
 
 //import './temasTS/01-tipos-bas.ts'
 //import './temasTS/02-obj-interface-arre.ts'
-import './temasTS/03-funciones.ts'
+//import './temasTS/03-funciones.ts'
+//import './temasTS/06-importar-exportar.ts'
+//import './temasTS/07-clases.ts'
+import './temasTS/08-herencia.ts'
 
 document.querySelector<HTMLDivElement>('#app')!.innerHTML = `
   <div>
